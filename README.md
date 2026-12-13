@@ -50,7 +50,7 @@ This repository is a work in progress. New solutions will be added regularly as 
 
 ## 🔗 Connect
 
-- **LeetCode:** [My LeetCode Profile]([https://leetcode.com/](https://leetcode.com/u/ruhansk/)
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/ruhansk/)
 - **GitHub:** [My GitHub Profile](https://github.com/Ruhan1007)
 
 ---
