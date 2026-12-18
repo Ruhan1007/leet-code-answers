@@ -1,0 +1,10 @@
+class MapSum:
+
+    def __init__(self):
+        self.mp = {}
+
+    def insert(self, key: str, val: int) -> None:
+        self.mp[key] = val
+
+    def sum(self, prefix: str) -> int:
+        return sum(v for k, v in self.mp.items() if k.startswith(prefix))
