@@ -5,7 +5,6 @@ class Solution:
         start = ''.join(str(num) for row in board for num in row)
         target = "123450"
 
-        # Possible swaps for each position of 0
         neighbors = {
             0: [1, 3],
             1: [0, 2, 4],
@@ -27,7 +26,6 @@ class Solution:
             zero = state.index('0')
 
             for next_pos in neighbors[zero]:
-                # Swap 0 with an adjacent tile
                 chars = list(state)
                 chars[zero], chars[next_pos] = (
                     chars[next_pos],
