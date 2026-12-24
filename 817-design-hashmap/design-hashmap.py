@@ -1,4 +1,3 @@
-
 class MyHashMap:
 
     def __init__(self):
