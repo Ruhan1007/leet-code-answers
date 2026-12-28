@@ -1,5 +1,3 @@
-import heapq
-
 class Solution:
     def mincostToHireWorkers(self, quality: list[int], wage: list[int], k: int) -> float:
         workers = sorted((wage[i] / quality[i], quality[i]) for i in range(len(quality)))
