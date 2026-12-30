@@ -1,5 +1,3 @@
-import heapq
-
 class Solution:
     def reachableNodes(self, edges: list[list[int]], maxMoves: int, n: int) -> int:
         adj = [[] for _ in range(n)]
